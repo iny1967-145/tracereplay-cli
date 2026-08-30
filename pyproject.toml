@@ -1,0 +1,6 @@
+[project]
+name = "tracereplay-cli"
+version = "0.1.0"
+description = "Replay failed HTTP traces from a JSONL log with capped retries"
+requires-python = ">=3.10"
+authors = [{ name = "Gavin Ellis" }]
